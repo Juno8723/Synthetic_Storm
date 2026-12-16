@@ -1,0 +1,7 @@
+zone_centroid,Agriculture,Assembly,Commercial,Education,Government,Industrial,Residential,Unclassified,Utility and Misc,All
+From 96hr (all 7 storms),0,0,0,0,0,0,1,1,0,2
+From 10yr,0,0,1,1,0,0,2,3,0,7
+From 6hr,1,0,4,0,0,0,19,3,0,27
+"From 100yr 24hr (median, Q1, Q4)",0,0,1,0,0,0,5,9,0,15
+500yr only,2,0,10,2,1,0,49,11,0,75
+not flooded,1109,1205,11378,1367,776,1990,172509,9360,289,199983

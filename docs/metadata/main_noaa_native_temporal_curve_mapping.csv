@@ -1,0 +1,6 @@
+temporal_case_final,noaa_temporal_case,noaa_percentile_or_curve,mapping_rule,mapping_confidence,status,notes
+first_quartile_peak_p50,First-Quartile Case,50%,"Direct 1:1 mapping to NOAA's First-Quartile Case, 50th-percentile (median) curve.",high,resolved,
+second_quartile_peak_p50,Second-Quartile Case,50%,"Direct 1:1 mapping to NOAA's Second-Quartile Case, 50th-percentile (median) curve.",high,resolved,
+third_quartile_peak_p50,Third-Quartile Case,50%,"Direct 1:1 mapping to NOAA's Third-Quartile Case, 50th-percentile (median) curve.",high,resolved,
+fourth_quartile_peak_p50,Fourth-Quartile Case,50%,"Direct 1:1 mapping to NOAA's Fourth-Quartile Case, 50th-percentile (median) curve.",high,resolved,
+all_cases_p50,All Cases,50%,"Direct 1:1 mapping to NOAA's combined All Cases curve, 50th-percentile (median).",high,resolved,

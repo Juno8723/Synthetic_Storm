@@ -1,0 +1,20 @@
+final hyetograph database GIS Validation Report - Product B (full temporal sensitivity)
+==================================================
+
+[PASS] gpkg_exists: 1/1
+[PASS] required_layers_exist: 16/16
+[PASS] representative_layers_have_59_features_each: 15/15
+[PASS] all_scenarios_layer_has_expected_feature_count: 1/1
+[PASS] geometry_valid_and_non_empty: 16/16
+[PASS] crs_documented: 16/16
+[PASS] huc8_id_populated: 16/16
+[PASS] rainfall_depth_populated_in_scenario_layers: 16/16
+[PASS] max_incremental_rainfall_populated_in_scenario_layers: 16/16
+[PASS] time_of_max_incremental_rainfall_populated_in_scenario_layers: 16/16
+[PASS] temporal_distribution_area_populated_in_scenario_layers: 16/16
+[PASS] noaa_temporal_case_populated_in_scenario_layers: 16/16
+[PASS] noaa_percentile_or_curve_populated_in_scenario_layers: 16/16
+[PASS] status_populated_in_scenario_layers: 16/16
+[PASS] huc8_geometry_matches_full_source_not_clipped: 1/1
+[PASS] shapefile_field_name_mapping_documented: 1/1
+ALL CHECKS PASSED

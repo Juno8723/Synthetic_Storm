@@ -1,0 +1,7 @@
+gauge,initial_loss_mm,const_loss_mm_h,response_volume,residual
+MtnBrook,13.0268,3.8818,0.9477,0.0421
+CahabaHts,13.0197,3.8818,0.9542,0.0433
+Hoover,13.0133,3.8817,0.9464,0.0465
+Acton,13.0076,3.8816,0.942,0.0496
+Helena,12.9992,3.8825,0.9386,0.0738
+Centreville,13.0405,3.8849,0.9482,0.1355

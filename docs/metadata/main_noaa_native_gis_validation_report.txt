@@ -1,0 +1,21 @@
+final hyetograph database GIS Validation Report - Product A (main NOAA-native)
+==================================================
+
+[PASS] gpkg_exists: 1/1
+[PASS] required_layers_exist: 13/13
+[PASS] huc8_temporal_distribution_assignment_final_has_59_features: 1/1
+[PASS] representative_layers_have_59_features_each: 11/11
+[PASS] all_scenarios_layer_has_expected_feature_count: 1/1
+[PASS] geometry_valid_and_non_empty: 13/13
+[PASS] crs_documented: 13/13
+[PASS] huc8_id_populated: 13/13
+[PASS] rainfall_depth_populated_in_scenario_layers: 12/12
+[PASS] max_incremental_rainfall_populated_in_scenario_layers: 12/12
+[PASS] time_of_max_incremental_rainfall_populated_in_scenario_layers: 12/12
+[PASS] temporal_distribution_area_populated_in_scenario_layers: 12/12
+[PASS] noaa_temporal_case_populated_in_scenario_layers: 12/12
+[PASS] noaa_percentile_or_curve_populated_in_scenario_layers: 12/12
+[PASS] status_populated_in_scenario_layers: 12/12
+[PASS] huc8_geometry_matches_full_source_not_clipped: 1/1
+[PASS] shapefile_field_name_mapping_documented: 1/1
+ALL CHECKS PASSED

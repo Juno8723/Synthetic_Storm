@@ -1,0 +1,23 @@
+final hyetograph database Validation Report - Product B (full temporal sensitivity)
+==================================================
+
+[PASS] scenario_count_matches_expected (coverage): 1/1
+[PASS] every_scenario_has_a_hyetograph (coverage): 63720/63720
+[PASS] sum_incremental_equals_rainfall_depth (mass_balance): 63720/63720
+[PASS] final_cumulative_rainfall_equals_rainfall_depth (mass_balance): 63720/63720
+[PASS] final_cumulative_percent_equals_100 (mass_balance): 63720/63720
+[PASS] cumulative_percent_non_decreasing (mass_balance): 63720/63720
+[PASS] incremental_rainfall_non_negative_beyond_noaa_rounding (mass_balance): 63720/63720
+[PASS] duration_hour_matches_final_time_hour (mass_balance): 63720/63720
+[PASS] no_duplicate_time_steps_per_scenario (mass_balance): 63720/63720
+[PASS] rainfall_depth_matches_depth_table (consistency): 63720/63720
+[PASS] temporal_distribution_source_populated (field_completeness): 2898720/2898720
+[PASS] temporal_distribution_area_populated (field_completeness): 2898720/2898720
+[PASS] noaa_temporal_case_populated (field_completeness): 2898720/2898720
+[PASS] noaa_percentile_or_curve_populated (field_completeness): 2898720/2898720
+[PASS] sequatchie_uses_volume2 (special_case): 1/1
+[PASS] no_invented_values (integrity): 2898720/2898720
+[PASS] all_percentile_identifiers_are_official_noaa_curves (integrity): 1/1
+
+Actual scenario count: 63720
+ALL CHECKS PASSED

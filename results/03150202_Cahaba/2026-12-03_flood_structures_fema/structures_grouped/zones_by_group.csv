@@ -1,0 +1,19 @@
+group,level,name,case,area_km2,structures
+return_period,storm,10yr,RP010_all,21.93,9
+return_period,storm,100yr,RP100_all,31.11,48
+return_period,storm,500yr,RP500_all,38.3,126
+return_period,zone,From 10yr (all 3),,21.93,9
+return_period,zone,From 100yr,,9.18,39
+return_period,zone,500yr only,,7.19,78
+duration,storm,96hr,RP100_D96h,15.23,2
+duration,storm,6hr,RP100_D6h,29.19,36
+duration,storm,24hr,RP100_all,31.11,48
+duration,zone,From 96hr (all 3),,15.23,2
+duration,zone,From 6hr,,13.96,34
+duration,zone,24hr only,,1.92,12
+temporal,storm,Q4 (late peak),RP100_Q4,30.96,48
+temporal,storm,all-storm median,RP100_all,31.11,48
+temporal,storm,Q1 (early peak),RP100_Q1,31.76,51
+temporal,zone,From Q4 (late peak) (all 3),,30.96,48
+temporal,zone,From all-storm median,,0.2,0
+temporal,zone,Q1 (early peak) only,,0.6,3

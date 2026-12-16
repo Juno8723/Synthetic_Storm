@@ -1,5 +1,29 @@
-.claude/
-data/
+# Editor and system files
 __pycache__/
 *.pyc
 .DS_Store
+*:Zone.Identifier
+
+# Machine-specific paths (template: local_paths.example.json)
+local_paths.json
+
+# Local working notes
+*.ko.md
+
+# Data: only README files are versioned
+data/**
+!data/**/
+!data/**/README*.md
+data/02_hms_inputs/**/README*.md
+
+# Archive: only README.md files and scripts are versioned
+docs/archive/**
+!docs/archive/**/
+!docs/archive/**/README.md
+!docs/archive/*/scripts/*.py
+!docs/archive/*/scripts/*.sh
+docs/archive/2026-11_triton_first_runs/scripts/package_triton_gauge_inflow_mainstem_figures.py
+
+# Large or intermediate outputs
+results/**/*.npz
+docs/metadata/backups/

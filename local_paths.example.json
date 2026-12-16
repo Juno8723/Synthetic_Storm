@@ -1,0 +1,4 @@
+{
+  "dem_root": "/path/to/dem_root",
+  "triton_hpc_dir": "/scratch/<user>/Triton"
+}
